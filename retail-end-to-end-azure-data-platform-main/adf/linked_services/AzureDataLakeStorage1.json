@@ -1,0 +1,15 @@
+{
+  "name": "AzureDataLakeStorage1",
+  "properties": {
+    "annotations": [],
+    "type": "AzureBlobFS",
+    "typeProperties": {
+      "url": "https://retailprojectsrl.dfs.core.windows.net/",
+      "accountKey": {
+        "type": "SecureString",
+        "value": "@accountKey_stored_in_azure_key_vault"
+      }
+    }
+  },
+  "type": "Microsoft.DataFactory/factories/linkedServices"
+}

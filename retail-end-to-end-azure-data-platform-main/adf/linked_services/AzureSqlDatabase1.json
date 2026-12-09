@@ -1,0 +1,20 @@
+{
+  "name": "AzureSqlDatabase1",
+  "properties": {
+    "annotations": [],
+    "type": "AzureSqlDatabase",
+    "typeProperties": {
+      "server": "pocserver89.database.windows.net",
+      "database": "pocdatabase-retail",
+      "encrypt": "mandatory",
+      "trustServerCertificate": false,
+      "authenticationType": "SQL",
+      "userName": "connectingsrl",
+      "password": {
+        "type": "SecureString",
+        "value": "@password_stored_in_azure_key_vault"
+      }
+    }
+  },
+  "type": "Microsoft.DataFactory/factories/linkedServices"
+}
