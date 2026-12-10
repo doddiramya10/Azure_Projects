@@ -1,0 +1,29 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "dfg2_stores_transformation",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "stores_dataflow": {
+      "queryId": "ac6ea734-5127-40b9-8663-0e30cbc9c4fa",
+      "queryName": "stores_dataflow",
+      "loadEnabled": false
+    },
+    "DefaultDestination": {
+      "queryId": "4556cf70-3d7b-4101-b393-5b12dd290c96",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"0fc6e44b-57f7-4b53-af1a-288351a424fa\",\"DatasourceId\":\"b0c4a708-6941-4cca-8e4b-fcf33c54140d\"}"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+table dim_store
+	lineageTag: e17ec2ac-0785-44e5-ac98-f40e9607794c
+	sourceLineageTag: [gold].[dim_store]
+
+	column store_id
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 32ff9a8c-a405-4339-8031-67c75e4ec9dc
+		sourceLineageTag: store_id
+		summarizeBy: none
+		sourceColumn: store_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column store_type
+		dataType: string
+		sourceProviderType: varchar(8000)
+		lineageTag: bacfd079-851c-4759-bbf8-6e322ba2ee96
+		sourceLineageTag: store_type
+		summarizeBy: none
+		sourceColumn: store_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column store_size
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: b9eced95-d8c8-44af-ab9d-5ed780396474
+		sourceLineageTag: store_size
+		summarizeBy: none
+		sourceColumn: store_size
+
+		annotation SummarizationSetBy = Automatic
+
+	column _gold_processed_at
+		dataType: dateTime
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: 25b02012-89c5-4669-8ac2-036263e83f27
+		sourceLineageTag: _gold_processed_at
+		summarizeBy: none
+		sourceColumn: _gold_processed_at
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_store = entity
+		mode: directLake
+		source
+			entityName: dim_store
+			schemaName: gold
+			expressionSource: DatabaseQuery
+
+	annotation PBI_ResultType = Table
+

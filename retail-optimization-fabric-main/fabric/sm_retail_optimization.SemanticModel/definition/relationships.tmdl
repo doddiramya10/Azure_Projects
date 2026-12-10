@@ -1,0 +1,12 @@
+relationship e18a3828-50b5-fe30-ca1c-a4ba7701f319
+	fromColumn: fact_weekly_sales.store_id
+	toColumn: dim_store.store_id
+
+relationship fd47e46f-af4f-939e-8c8f-9ad76ada6461
+	fromColumn: fact_weekly_sales.department_id
+	toColumn: dim_department.department_id
+
+relationship b175b7f9-288e-1122-df89-816309993345
+	fromColumn: fact_weekly_sales.date
+	toColumn: dim_date.date
+

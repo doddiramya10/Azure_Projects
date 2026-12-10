@@ -1,0 +1,35 @@
+table dim_department
+	lineageTag: 0930bc2d-e838-4806-9a0e-5860dccd2ef4
+	sourceLineageTag: [gold].[dim_department]
+
+	column department_id
+		dataType: int64
+		formatString: 0
+		sourceProviderType: int
+		lineageTag: 554c356b-9e09-43c1-8867-042bdea526e3
+		sourceLineageTag: department_id
+		summarizeBy: none
+		sourceColumn: department_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column _gold_processed_at
+		dataType: dateTime
+		formatString: General Date
+		sourceProviderType: datetime2
+		lineageTag: 9ee186c1-c54b-4538-b5cd-bc1cf5d207b9
+		sourceLineageTag: _gold_processed_at
+		summarizeBy: none
+		sourceColumn: _gold_processed_at
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_department = entity
+		mode: directLake
+		source
+			entityName: dim_department
+			schemaName: gold
+			expressionSource: DatabaseQuery
+
+	annotation PBI_ResultType = Table
+
